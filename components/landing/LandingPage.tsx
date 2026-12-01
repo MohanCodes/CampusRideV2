@@ -100,9 +100,15 @@ export function LandingPage() {
                 Rides with students you can trust. Find someone already heading your way, then
                 choose an approved public place to meet.
               </p>
-              <a href="#how" className="btn-primary mt-[18px]">
-                See how it works <span aria-hidden="true">↗</span>
-              </a>
+              <div className="mt-[18px] flex flex-col items-start gap-2">
+                <Link href="/sign-in" className="btn-primary max-w-full px-7 py-5 text-[1.125rem]">
+                  <span className="min-w-0">Continue with School Email</span>
+                  <span aria-hidden="true">↗</span>
+                </Link>
+                <a href="#how" className="link inline-flex min-h-[44px] items-center text-sm">
+                  See how it works
+                </a>
+              </div>
               <p className="t-small mb-6 mt-[17px] text-muted min-[651px]:mb-[45px]">Built by students.</p>
             </div>
 
