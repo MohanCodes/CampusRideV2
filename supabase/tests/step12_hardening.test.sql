@@ -1,6 +1,6 @@
 -- Step 12: the health check, the email backlog alert, and the standing security rules. Everything rolls back.
 begin;
-select plan(17);
+select plan(16);
 
 insert into auth.users (id, email) values
   ('00000000-0000-0000-0000-000000000e01', 'ada@hmc.edu'), ('00000000-0000-0000-0000-000000000e02', 'stu@pomona.edu');
